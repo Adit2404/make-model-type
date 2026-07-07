@@ -32,7 +32,7 @@ something needs to happen.
 #Solutions needed
 
 We need to review the operational aspect of this application and
-are interested too see if you have some ideas on this matter.
+are interested to see if you have some ideas on this matter.
 We'd appreciate it is if you can put (at leasts one) of these ideas
 in practice and show us in code how this actually could work.
 
